@@ -979,6 +979,18 @@ p {
   line-height:1.7;
 }
 
+.editor-install-command {
+  display:block;
+  flex:1 1 100%;
+  min-width:0;
+  padding:12px 16px;
+  background:var(--paper);
+  font-family:var(--mono);
+  font-size:var(--text-caption);
+  overflow-x:auto;
+  white-space:nowrap;
+}
+
 .workflow-steps {
   list-style:none;
   padding:0;
@@ -1218,7 +1230,7 @@ p {
   margin-top:16px;
 }
 
-.preview-label {
+.release-label {
   font-family:var(--mono);
   font-size:var(--text-label);
   letter-spacing:1px;
@@ -1228,7 +1240,7 @@ p {
   gap:9px;
 }
 
-.preview-label .status-dot {
+.release-label .status-dot {
   background:var(--lime);
   width:5px;
   height:5px;
@@ -1241,6 +1253,8 @@ p {
 }
 
 .platform {
+  display:flex;
+  flex-direction:column;
   background:#23352e;
   border:1px solid #4e5e46;
   padding:24px 25px 0;
@@ -1281,18 +1295,79 @@ p {
   min-height:18px;
 }
 
-.platform>a {
+.platform-downloads {
+  margin-top:auto;
+}
+
+.download-pair {
   display:flex;
+  flex-wrap:wrap;
+  align-items:center;
   justify-content:space-between;
-  gap:10px;
+  gap:12px;
   border-top:1px solid #4e5e46;
   padding:16px 0;
   font-size:var(--text-small);
-  color:var(--lime);
 }
 
-.platform>a:hover {
+.download-pair>span {
+  color:#d8e4cc;
+}
+
+.download-pair>div {
+  display:flex;
+  gap:16px;
+}
+
+.download-pair a {
+  color:var(--lime);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+
+.download-pair a:hover {
   color:white;
+}
+
+.extension-download {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  border:1px solid #4e5e46;
+  padding:28px;
+  margin-top:24px;
+}
+
+.extension-download>div {
+  flex:1 1 380px;
+  min-width:0;
+}
+
+.extension-download h3 {
+  font-size:1.375rem;
+}
+
+.extension-download p {
+  color:#c3d4b1;
+  font-size:var(--text-small);
+  margin-top:10px;
+}
+
+.button-lime {
+  color:var(--ink);
+  background:var(--lime);
+}
+
+.button-lime:hover {
+  background:#e2ff8a;
+}
+
+.editor-hosts {
+  font-size:var(--text-caption);
+  color:#c3d4b1;
+  margin-top:16px;
 }
 
 .start-resources {
@@ -1317,7 +1392,7 @@ p {
   outline-color:var(--lime);
 }
 
-.preview-note {
+.release-note {
   font-size:15px;
   line-height:1.8;
   color:#b3c0a7;
@@ -1327,7 +1402,7 @@ p {
   max-width:950px;
 }
 
-.preview-note a {
+.release-note a {
   text-decoration:underline;
   text-underline-offset:3px;
 }
@@ -1862,7 +1937,7 @@ p {
   .start-resources a {
     justify-content:space-between;
   }
-  .preview-note {
+  .release-note {
     margin-top:26px;
   }
   .contribute {
