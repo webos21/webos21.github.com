@@ -8,7 +8,7 @@
 # Site settings
 title: webos21
 brief-intro: CRT, CRT-CLI & crt-vscode — Native by design.
-description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Code. Signed native C/C++ development tools for Linux, Windows, and macOS.
+description: Native C/C++ development for Linux, Windows, and macOS with CRT Dev SDK, CRT-CLI, and CRT for VS Code.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://webos21.github.io" # the base hostname & protocol for your site
 

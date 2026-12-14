@@ -3,14 +3,10 @@
 The GitHub Pages homepage for [CRT](https://github.com/webos21/crt), a native
 C/C++ application runtime, [CRT-CLI](https://github.com/webos21/crt-cli),
 its development-environment manager, and [crt-vscode](https://github.com/webos21/crt-vscode),
-the CRT extension for VS Code. The page presents their official 0.5.0 releases.
+the CRT extension for VS Code.
 
-Release links cover signed Dev SDK and CLI packages for Linux/x86_64,
-Linux/aarch64, macOS/arm64, Windows/x64 and Windows/arm64, plus the signed
-VSIX. The editor workflow is verified on Linux/x86_64, macOS/arm64 and Windows/x64.
-Dev SDK 0.5.0 ships the C/C++ `dev` profile (`02-cxx`); upper runtime SDK stages
-are separate. VSIX installation, clangd integration and signature guidance
-link to the official project documentation.
+The download section links to each project’s README for current versions,
+packages, supported hosts, and installation requirements.
 
 The homepage is a responsive Korean/English landing page. Existing blog posts
 and their permalinks are preserved, with the post index at `/archive/`.
@@ -43,6 +39,5 @@ Its content and navigation work without JavaScript; language switching and
 clipboard copying are progressive enhancements. English is the default language
 when no language preference is saved; an explicit Korean or English choice is retained.
 
-Publishing follows this repository's GitHub Pages configuration. No separate
-Sites hosting or backend is required. Keep release scope and prerequisites
-aligned with the linked project READMEs and installation guides.
+Publishing follows this repository's GitHub Pages configuration. Keep download
+links pointed at the project READMEs so release information is maintained there.

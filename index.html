@@ -1,7 +1,7 @@
 ---
 layout: null
 title: CRT, CRT-CLI & crt-vscode — Native by design.
-description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Code. Build native C/C++ applications for Linux, Windows, and macOS with signed SDK, CLI, and VSIX packages.
+description: Build native C/C++ applications for Linux, Windows, and macOS with CRT Dev SDK, CRT-CLI, and CRT for VS Code.
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -43,12 +43,11 @@ description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Cod
   <main id="main">
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN SOURCE / RELEASE 0.5.0</p>
+        <p class="eyebrow"><span class="status-dot"></span> OPEN SOURCE / NATIVE C &amp; C++</p>
         <h1 id="hero-title">Native<br>by <span class="hero-accent">design.</span></h1>
         <p class="hero-lead" data-i18n="hero.lead">From embedded to desktop.<br>One C/C++ codebase.</p>
-        <p class="hero-description" data-i18n="hero.description">CRT Dev SDK, CRT-CLI, and CRT for VS Code 0.5.0 are officially released. Develop native C/C++ applications for Linux, Windows, and macOS in your terminal or VS Code.</p>
+        <p class="hero-description" data-i18n="hero.description">Build native C/C++ applications for Linux, Windows, and macOS with CRT. Use CRT-CLI in your terminal or build and test directly from VS Code.</p>
         <div class="hero-actions"><a class="button button-dark" href="#start"><span data-i18n="hero.cta">Start building</span><span aria-hidden="true">↗</span></a><a class="text-link" href="#projects"><span data-i18n="hero.explore">Explore the projects</span><span aria-hidden="true">↓</span></a></div>
-        <p class="hero-note"><span class="tiny-square" aria-hidden="true"></span><span data-i18n="hero.note">Official 0.5.0 release · Signed SDK, CLI, and VSIX available</span></p>
       </div>
       <div class="hero-visual" aria-label="CRT native application architecture">
         <div class="visual-caption"><span>THE NATIVE PATH</span><span>01 — 03</span></div>
@@ -62,13 +61,13 @@ description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Cod
     </section>
     <div class="principles"><div class="container principles-inner"><span data-i18n="principle.1">Embedded Linux first</span><span aria-hidden="true">+</span><span data-i18n="principle.2">Native builds per host</span><span aria-hidden="true">+</span><span data-i18n="principle.3">Built on Clang / LLVM</span><span aria-hidden="true">+</span><span data-i18n="principle.4">Developed in the open</span></div></div>
     <section id="projects" class="section container" aria-labelledby="projects-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="projects-title" data-i18n="projects.title">Explore the CRT projects</h2></div><p data-i18n="projects.description">A connected 0.5.0 release.<br>Runtime, developer tools, and editor integration.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="projects-title" data-i18n="projects.title">Explore the CRT projects</h2></div><p data-i18n="projects.description">Runtime, developer tools,<br>and editor integration.</p></div>
       <div class="project-grid">
         <article class="project project-runtime">
-          <div class="project-top"><span class="project-index">01</span><span class="pill">DEV SDK 0.5.0</span><span class="project-glyph" aria-hidden="true">{ }</span></div>
+          <div class="project-top"><span class="project-index">01</span><span class="pill">DEV SDK</span><span class="project-glyph" aria-hidden="true">{ }</span></div>
           <h3>crt<span class="accent">_</span></h3><p class="project-tagline" data-i18n="crt.tagline">Keep your app native.<br>Let the runtime bridge the platforms.</p>
-          <p class="project-description" data-i18n="crt.description">A Bionic-compatible C/C++ runtime and platform layer. The official Dev SDK 0.5.0 ships the dev profile at stage 02-cxx for C/C++ development; the compiler and OS SDK are provided separately.</p>
-          <ul class="feature-list"><li data-i18n="crt.feature1">SDKs for two Linux hosts, two Windows hosts, and macOS/arm64</li><li data-i18n="crt.feature2">Detached publisher signatures for SDK release files</li><li data-i18n="crt.feature3">Graphics, media, UI, and Web SDK delivery is separate</li></ul>
+          <p class="project-description" data-i18n="crt.description">A Bionic-compatible C/C++ runtime and platform layer. The Dev SDK provides the headers, libraries, and toolchain policy for native builds with an external compiler.</p>
+          <ul class="feature-list"><li data-i18n="crt.feature1">Native development for Linux, Windows, and macOS</li><li data-i18n="crt.feature2">Detached publisher signatures for SDK release files</li><li data-i18n="crt.feature3">Graphics, media, UI, and Web SDK delivery is separate</li></ul>
           <div class="release-fingerprint">
             <p data-i18n="crt.fingerprint">Release signing public key fingerprint</p>
             <span>SHA-256 · DER SubjectPublicKeyInfo</span>
@@ -78,10 +77,10 @@ description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Cod
           <div class="project-links"><a href="https://github.com/webos21/crt"><span data-i18n="common.repository">View on GitHub</span> <span aria-hidden="true">↗</span></a><a href="https://github.com/webos21/crt/blob/main/docs/README.md" data-i18n="common.docs">Read the docs</a></div>
         </article>
         <article class="project project-cli">
-          <div class="project-top"><span class="project-index">02</span><span class="pill">CLI 0.5.0</span><span class="project-glyph" aria-hidden="true">&gt;_</span></div>
+          <div class="project-top"><span class="project-index">02</span><span class="pill">DEVELOPER TOOLS</span><span class="project-glyph" aria-hidden="true">&gt;_</span></div>
           <h3>crt-cli<span class="accent">_</span></h3><p class="project-tagline" data-i18n="cli.tagline">From SDK selection to execution.<br>A workflow built for your terminal.</p>
-          <p class="project-description" data-i18n="cli.description">The signed CRT-CLI 0.5.0 connects SDK installation, project creation, builds, tests, and execution. Use the matching host Dev SDK 0.5.0 and external LLVM tools.</p>
-          <ul class="feature-list"><li data-i18n="cli.feature1">SDK installation and verification with a pinned public key and detached signatures</li><li data-i18n="cli.feature2">crt.json projects and direct LLVM builds</li><li data-i18n="cli.feature3">Editor API 1 for the VS Code extension</li></ul>
+          <p class="project-description" data-i18n="cli.description">Install and manage SDKs, create projects, and build, test, or run them from the terminal. Use the matching Dev SDK and external LLVM tools for your host.</p>
+          <ul class="feature-list"><li data-i18n="cli.feature1">SDK installation and verification with a pinned public key and detached signatures</li><li data-i18n="cli.feature2">crt.json projects and direct LLVM builds</li><li data-i18n="cli.feature3">Editor integration with CRT for VS Code</li></ul>
           <div class="project-links"><a href="https://github.com/webos21/crt-cli"><span data-i18n="common.repository">View on GitHub</span> <span aria-hidden="true">↗</span></a><a href="https://github.com/webos21/crt-cli/blob/main/docs/README.md" data-i18n="common.docs">Read the docs</a></div>
         </article>
         <article class="project project-editor">
@@ -92,22 +91,21 @@ description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Cod
           </div>
           <h3>crt-vscode</h3>
           <p class="project-tagline" data-i18n="editor.tagline">From builds to clangd code navigation.<br>Inside VS Code.</p>
-          <p class="project-description" data-i18n="editor.description">CRT for VS Code 0.5.0 calls crt-cli to build, test, and run C/C++ projects. Install the signed VSIX from its official GitHub release.</p>
+          <p class="project-description" data-i18n="editor.description">CRT for VS Code calls crt-cli to build, test, and run C/C++ projects from the editor.</p>
           <ul class="feature-list">
             <li data-i18n="editor.feature1">Build, Test, Run, and Doctor commands with Problems diagnostics</li>
             <li data-i18n="editor.feature2">Project Info reports the SDK, target, and prerequisites</li>
             <li data-i18n="editor.feature3">Export compile_commands.json and connect clangd</li>
           </ul>
-          <p class="editor-status" data-i18n="editor.status">VSIX 0.5.0 · Verified on Linux/x86_64, macOS/arm64, and Windows/x64</p>
           <div class="project-links">
             <a href="https://github.com/webos21/crt-vscode"><span data-i18n="common.repository">View on GitHub</span> <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/webos21/crt-vscode/releases/tag/v0.5.0" data-i18n="editor.release">Download VSIX 0.5.0</a>
+            <a href="#start-editor" data-i18n="editor.install">Install the extension</a>
           </div>
         </article>
       </div>
     </section>
     <section id="architecture" class="architecture-section" aria-labelledby="architecture-title"><div class="container architecture-grid">
-      <div class="architecture-copy"><p class="eyebrow">02 / UNDER THE HOOD</p><h2 id="architecture-title" data-i18n="architecture.title">From runtime to pixels.<br>One connected stack.</h2><p data-i18n="architecture.description">Build on a shared C/C++ foundation and add the layers you need. Develop and run the code for your embedded Linux product on native desktop hosts.</p><a class="text-link" href="https://github.com/webos21/crt/blob/main/docs/design/runtime_roadmap.md"><span data-i18n="architecture.link">Architecture &amp; roadmap</span><span aria-hidden="true">↗</span></a><div class="scope-note"><span class="mono-label">CURRENT SCOPE</span><p data-i18n="architecture.scope">Dev SDK 0.5.0 ships the C/C++ dev profile at stage 02-cxx. The upper graphics, media, UI, and Web layers are not included in this SDK; their implementation and distribution status are documented separately.</p><a href="https://github.com/webos21/crt/blob/main/STATUS.md" data-i18n="architecture.status">Current implementation status ↗</a></div></div>
+      <div class="architecture-copy"><p class="eyebrow">02 / UNDER THE HOOD</p><h2 id="architecture-title" data-i18n="architecture.title">From runtime to pixels.<br>One connected stack.</h2><p data-i18n="architecture.description">Build on a shared C/C++ foundation and add the layers you need. Develop and run the code for your embedded Linux product on native desktop hosts.</p><a class="text-link" href="https://github.com/webos21/crt/blob/main/docs/design/runtime_roadmap.md"><span data-i18n="architecture.link">Architecture &amp; roadmap</span><span aria-hidden="true">↗</span></a><div class="scope-note"><span class="mono-label">CURRENT SCOPE</span><p data-i18n="architecture.scope">The Dev SDK covers the C/C++ development profile. Check the CRT README for the SDK’s current contents and the status of the graphics, media, UI, and Web layers.</p><a href="https://github.com/webos21/crt/blob/main/STATUS.md" data-i18n="architecture.status">Current implementation status ↗</a></div></div>
       <div class="stack" aria-label="CRT runtime layers">
         <div class="stack-row stack-app"><span class="stack-number">APP</span><div><strong>Your application</strong><small>C / C++ source</small></div><span aria-hidden="true">↓</span></div>
         <div class="stack-row"><span class="stack-number">04</span><div><strong>Application UI & Web</strong><small>crtui / LVGL · crtweb / WebKit</small></div><span class="stack-tag" data-i18n="architecture.optional">Web optional</span></div>
@@ -119,8 +117,8 @@ description: Official 0.5.0 releases of CRT Dev SDK, CRT-CLI, and CRT for VS Cod
     </div></section>
     <section class="section container workflow-section" aria-labelledby="workflow-title">
       <div class="section-heading"><div><p class="eyebrow">03 / THE WORKFLOW</p><h2 id="workflow-title" data-i18n="workflow.title">From an idea to its first run.</h2></div><p data-i18n="workflow.description">An explicit, reproducible workflow.<br>Right in your familiar terminal.</p></div>
-      <div class="workflow-grid"><ol class="workflow-steps"><li><span>01</span><div><h3 data-i18n="workflow.step1.title">Prepare your environment</h3><p data-i18n="workflow.step1.description">Verify the signatures and digests of your host CLI and Dev SDK 0.5.0, then install the SDK and set up external LLVM tools.</p></div></li><li><span>02</span><div><h3 data-i18n="workflow.step2.title">Create and build</h3><p data-i18n="workflow.step2.description">Create a C/C++ project. Select your SDK and tool paths for the first build.</p></div></li><li><span>03</span><div><h3 data-i18n="workflow.step3.title">Test, run, repeat</h3><p data-i18n="workflow.step3.description">Continue building, testing, and running with the pinned SDK and tool configuration.</p></div></li></ol>
-        <div class="terminal"><div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>hello / terminal</span><button class="copy-button" type="button" hidden><span data-i18n="workflow.copy">Copy commands</span><span aria-hidden="true"> ⧉</span></button></div><div class="terminal-body"><p class="code-comment" data-i18n="workflow.codeNote"># After CLI and Dev SDK 0.5.0 setup · use actual tool paths</p><pre><code id="workflow-code">crt-cli sdk list
+      <div class="workflow-grid"><ol class="workflow-steps"><li><span>01</span><div><h3 data-i18n="workflow.step1.title">Prepare your environment</h3><p data-i18n="workflow.step1.description">Use the project READMEs to choose matching CLI and Dev SDK packages for your host. Verify the packages and set up the external tools before building.</p></div></li><li><span>02</span><div><h3 data-i18n="workflow.step2.title">Create and build</h3><p data-i18n="workflow.step2.description">Create a C/C++ project. Select your SDK and tool paths for the first build.</p></div></li><li><span>03</span><div><h3 data-i18n="workflow.step3.title">Test, run, repeat</h3><p data-i18n="workflow.step3.description">Continue building, testing, and running with the pinned SDK and tool configuration.</p></div></li></ol>
+        <div class="terminal"><div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>hello / terminal</span><button class="copy-button" type="button" hidden><span data-i18n="workflow.copy">Copy commands</span><span aria-hidden="true"> ⧉</span></button></div><div class="terminal-body"><p class="code-comment" data-i18n="workflow.codeNote"># After installing CRT-CLI and the Dev SDK, use your actual tool paths</p><pre><code id="workflow-code">crt-cli sdk list
 crt-cli new hello --language cxx
 crt-cli build --project hello \
   --cc /path/to/clang \
@@ -128,63 +126,43 @@ crt-cli build --project hello \
   --linker /path/to/ld.lld \
   --ar /path/to/llvm-ar
 crt-cli test --project hello
-crt-cli run --project hello</code></pre><div class="terminal-bottom"><span class="terminal-prompt" aria-hidden="true">❯</span><span class="cursor" aria-hidden="true"></span><span>C / C++ · CRT Dev SDK · LLVM</span></div></div><p class="terminal-note" data-i18n="workflow.note">C++ example after SDK installation. Use Xcode tool paths on macOS and LLVM plus OS SDK paths on Windows. Follow the first-project guide for your host setup.</p></div>
+crt-cli run --project hello</code></pre><div class="terminal-bottom"><span class="terminal-prompt" aria-hidden="true">❯</span><span class="cursor" aria-hidden="true"></span><span>C / C++ · CRT Dev SDK · LLVM</span></div></div><p class="terminal-note" data-i18n="workflow.note">C++ example after SDK installation. See the CRT-CLI README for installation and toolchain setup on your host.</p></div>
       </div><p class="copy-status" role="status" aria-live="polite"></p>
       <aside class="editor-workflow" aria-labelledby="editor-workflow-title">
         <div>
-          <h3 id="editor-workflow-title" data-i18n="workflow.editor.title">Install 0.5.0 in VS Code</h3>
-          <p data-i18n="workflow.editor.description">Install the verified VSIX and prepare CLI and Dev SDK 0.5.0. Open a trusted folder containing crt.json and set crt.cliPath to the absolute CLI path. Configure the project SDK and LLVM tools through the CLI, then build, test, run, and export a compilation database for clangd using the CRT commands.</p>
+          <h3 id="editor-workflow-title" data-i18n="workflow.editor.title">Set up CRT in VS Code</h3>
+          <p data-i18n="workflow.editor.description">Follow the extension README to install the VSIX and select a compatible CLI and Dev SDK. Configure the project in the CLI before building or exporting a compilation database for clangd.</p>
         </div>
-        <code class="editor-install-command">code --install-extension crt-vscode-0.5.0.vsix</code>
-        <a class="text-link" href="https://github.com/webos21/crt-vscode#install-050">
-          <span data-i18n="workflow.editor.link">Installation and clangd setup</span><span aria-hidden="true">↗</span>
+        <a class="text-link" href="#start-editor">
+          <span data-i18n="workflow.editor.link">VS Code downloads and setup</span>
         </a>
       </aside>
     </section>
     <section class="use-cases container" aria-labelledby="use-cases-title"><div><p class="eyebrow">BUILT WITH EMBEDDED IN MIND</p><h2 id="use-cases-title" data-i18n="usecases.title">Small devices.<br>Bigger possibilities.</h2></div><div class="use-case-items"><div><span aria-hidden="true">▤</span><h3 data-i18n="usecases.hmi">Industrial HMI</h3><p data-i18n="usecases.hmiText">Control panel and dashboard prototypes</p></div><div><span aria-hidden="true">▷</span><h3 data-i18n="usecases.media">Media &amp; displays</h3><p data-i18n="usecases.mediaText">Streaming clients and STB / TV interfaces</p></div><div><span aria-hidden="true">⌁</span><h3 data-i18n="usecases.native">Native visualization</h3><p data-i18n="usecases.nativeText">GPU experiments and desktop development tools</p></div></div></section>
     <section id="start" class="start-section" aria-labelledby="start-title"><div class="container">
-      <div class="start-heading"><div><p class="eyebrow">04 / GET STARTED</p><h2 id="start-title" data-i18n="start.title">Your next native project<br>starts here.</h2></div><div><span class="release-label"><span class="status-dot"></span> OFFICIAL RELEASE / 0.5.0</span><p data-i18n="start.description">Choose signed CLI and Dev SDK packages for five hosts.<br>The VS Code extension is provided as a separate VSIX.</p></div></div>
-      <div class="platform-grid">
-        <article class="platform">
-          <div class="platform-heading"><h3>Linux</h3><span aria-hidden="true">↳</span></div>
-          <p>CLI + Dev SDK / 0.5.0</p>
-          <small data-i18n="start.linux">External LLVM 21 required · arm64 verified on Ubuntu 26.04 / glibc 2.43</small>
-          <div class="platform-downloads">
-          <div class="download-pair"><span>x86_64</span><div><a href="https://github.com/webos21/crt-cli/releases/tag/v0.5.0%2Blinux.x64" aria-label="CRT-CLI 0.5.0 Linux x86_64">CLI</a><a href="https://github.com/webos21/crt/releases/tag/v0.5.0%2Blinux.x64" aria-label="CRT Dev SDK 0.5.0 Linux x86_64">Dev SDK</a></div></div>
-          <div class="download-pair"><span>aarch64</span><div><a href="https://github.com/webos21/crt-cli/releases/tag/v0.5.0%2Blinux.arm64" aria-label="CRT-CLI 0.5.0 Linux aarch64">CLI</a><a href="https://github.com/webos21/crt/releases/tag/v0.5.0%2Blinux.arm64" aria-label="CRT Dev SDK 0.5.0 Linux aarch64">Dev SDK</a></div></div>
-          </div>
-        </article>
-        <article class="platform">
-          <div class="platform-heading"><h3>Windows</h3><span aria-hidden="true">⊞</span></div>
-          <p>CLI + Dev SDK / 0.5.0</p>
-          <small data-i18n="start.windows">Requires external LLVM + Windows SDK</small>
-          <div class="platform-downloads">
-          <div class="download-pair"><span>x64</span><div><a href="https://github.com/webos21/crt-cli/releases/tag/v0.5.0%2Bwindows.x64" aria-label="CRT-CLI 0.5.0 Windows x64">CLI</a><a href="https://github.com/webos21/crt/releases/tag/v0.5.0%2Bwindows.x64" aria-label="CRT Dev SDK 0.5.0 Windows x64">Dev SDK</a></div></div>
-          <div class="download-pair"><span>ARM64</span><div><a href="https://github.com/webos21/crt-cli/releases/tag/v0.5.0%2Bwindows.arm64" aria-label="CRT-CLI 0.5.0 Windows ARM64">CLI</a><a href="https://github.com/webos21/crt/releases/tag/v0.5.0%2Bwindows.arm64" aria-label="CRT Dev SDK 0.5.0 Windows ARM64">Dev SDK</a></div></div>
-          </div>
-        </article>
-        <article class="platform">
-          <div class="platform-heading"><h3>macOS</h3><span aria-hidden="true">⌘</span></div>
-          <p>CLI + Dev SDK / 0.5.0</p>
-          <small data-i18n="start.macos">macOS 15.0 or later · Xcode Command Line Tools required</small>
-          <div class="platform-downloads">
-          <div class="download-pair"><span>Apple Silicon / arm64</span><div><a href="https://github.com/webos21/crt-cli/releases/tag/v0.5.0%2Bmacos.arm64" aria-label="CRT-CLI 0.5.0 macOS Apple Silicon / arm64">CLI</a><a href="https://github.com/webos21/crt/releases/tag/v0.5.0%2Bmacos.arm64" aria-label="CRT Dev SDK 0.5.0 macOS Apple Silicon / arm64">Dev SDK</a></div></div>
-          </div>
-        </article>
+      <div class="start-heading">
+        <h2 id="start-title" data-i18n="start.title">Downloads and installation</h2>
+        <p data-i18n="start.description">See each project’s README for the latest version, downloads, and installation requirements.</p>
       </div>
-      <div class="extension-download">
-        <div><h3>CRT for VS Code 0.5.0</h3><p data-i18n="start.editor">VS Code 1.90 or later · Requires CLI 0.5.0 (Editor API 1) and the Dev SDK. Install the VSIX from GitHub; it is not listed on Marketplace.</p></div>
-        <a class="button button-lime" href="https://github.com/webos21/crt-vscode/releases/tag/v0.5.0" data-i18n="editor.release">Download VSIX 0.5.0</a>
-      </div>
-      <p class="editor-hosts" data-i18n="start.editorHosts">Editor workflow verified on Linux/x86_64, macOS/arm64, and Windows/x64. The editor workflow on Linux/aarch64 and Windows/arm64 has not been verified.</p>
-      <div class="start-resources">
-        <a href="https://github.com/webos21/crt#download-development-sdk-050" data-i18n="start.sdk">Dev SDK 0.5.0 release guide</a>
-        <a href="https://github.com/webos21/crt-cli#try-the-local-workflow" data-i18n="start.workflow">Your first CLI 0.5.0 project</a>
-        <a href="https://github.com/webos21/crt-vscode#install-050" data-i18n="start.editorGuide">VS Code installation guide</a>
-        <a href="https://github.com/webos21/crt/blob/main/docs/guides/faq.md">FAQ</a>
+      <div class="download-grid">
+        <article class="download-card">
+          <h3>CRT Dev SDK</h3>
+          <p data-i18n="start.sdk">Find signed SDK packages and check the requirements for your host.</p>
+          <a href="https://github.com/webos21/crt/blob/main/README.md">CRT README</a>
+        </article>
+        <article class="download-card">
+          <h3>CRT-CLI</h3>
+          <p data-i18n="start.cli">Find the CLI and matching SDK, then build your first project.</p>
+          <a href="https://github.com/webos21/crt-cli/blob/main/README.md">CRT-CLI README</a>
+        </article>
+        <article class="download-card" id="start-editor">
+          <h3>CRT for VS Code</h3>
+          <p data-i18n="start.editor">Find the signed VSIX and the instructions for CLI and clangd setup.</p>
+          <a href="https://github.com/webos21/crt-vscode/blob/main/README.md">crt-vscode README</a>
+        </article>
       </div>
       <p class="release-note">
-        <span data-i18n="start.note">0.5.0 is an official release of pre-1.0 developer software. Before installing, verify the digests and detached signatures of the SDK, CLI, VSIX, and required metadata with a trusted publisher key. See the release documentation for verified host and tool combinations.</span>
+        <span data-i18n="start.note">Follow the READMEs to verify release file digests and signatures before installing.</span>
         <a href="https://github.com/webos21/crt/blob/main/docs/security/publisher_signing.md" data-i18n="start.signing">Publisher key and verification guide</a>
       </p>
     </div></section>
